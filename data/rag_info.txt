@@ -1,0 +1,13 @@
+Retrieval-Augmented Generation (RAG) is an AI technique that combines information 
+retrieval with text generation. It works by first retrieving relevant documents 
+from a knowledge base, then using this information to generate more accurate and 
+informative responses.
+
+The main advantages of RAG include:
+1. Reduced hallucinations in AI responses
+2. Ability to incorporate up-to-date information
+3. Transparency through source attribution
+4. Cost-effective compared to model fine-tuning
+
+RAG systems typically use vector databases to store and retrieve document embeddings 
+efficiently.
